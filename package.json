@@ -20,6 +20,8 @@
   "homepage": "https://github.com/emifos/ca-frameworks#readme",
   "devDependencies": {
     "@tailwindcss/cli": "^4.2.2",
+    "prettier": "^3.8.1",
+    "prettier-plugin-tailwindcss": "^0.7.2",
     "tailwindcss": "^4.2.2"
   }
 }
