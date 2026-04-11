@@ -45,13 +45,13 @@ Follow this steps to run the project locally
 1. Clone the repository
 
 ```bash
-  git clone
+  git clone https://github.com/emifos/ca-frameworks.git
 ```
 
 2. Navigate to the project folder
 
 ```
- cd
+ cd ca-frameworks
 ```
 
 3. Open the project in code editor (VS Code)
@@ -68,10 +68,10 @@ Follow this steps to run the project locally
 
 ## **Usage**
 
-After starting the project:
+After starting the project, you can explore a simulation of the application:
 
-- Log in to your account
-- View profile, this includes profile image, username, follow-button, area for posts-count, following, followers and a list of users post.
+- Log in to your account 
+- View a user profile, this includes profile image, username, follow-button, area for posts-count, following, followers and a list of users post.
 - View all posts in the feed. View a search-bar for posts, form for create post and filters/sort options.
 
 ## **Licence**
