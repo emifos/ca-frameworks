@@ -121,12 +121,14 @@
       </div>
     </nav>
     <!--Main Content-->
-    <div class="grid h-screen grid-cols-4 gap-6">
+    <div class="grid grid-cols-1 gap-6 md:grid-cols-[340px_minmax(0,1fr)]">
       <!--Sidebar Desktop-->
-      <div class="mt-8 hidden h-full flex-col bg-purple-100 p-4 pt-6 md:flex">
+      <div
+        class="mx-4 mt-12 hidden h-fit flex-col self-start rounded-xl bg-white p-4 pt-6 shadow-sm md:flex"
+      >
         <div class="mb-6">
           <div
-            class="flex items-center rounded-lg border-2 border-pink-500 px-3 py-2"
+            class="flex items-center rounded-lg border-2 border-gray-300 px-3 py-2"
           >
             <form class="flex w-full items-center">
               <label for="search" class="sr-only">Search</label>
@@ -145,7 +147,7 @@
             </form>
           </div>
         </div>
-        <nav class="space-y-2">
+        <nav class="mb-2 space-y-2">
           <a href="#" class="flex items-center justify-between px-3 py-2">
             <span
               class="flex items-center gap-2 text-gray-700 hover:text-pink-500"
@@ -170,20 +172,20 @@
             <i class="fa-solid fa-cog mr-2"></i>Settings
           </a>
         </nav>
-        <footer class="mt-auto border-b pb-4">
-          <div class="mt-auto flex justify-around pt-4">
+        <footer class="mt-auto border-t border-gray-200 pt-2 pb-4">
+          <div class="mt-auto flex justify-around pt-6">
             <i class="fa-brands fa-instagram text-xl text-gray-700"></i>
             <i class="fa-brands fa-facebook text-xl text-gray-700"></i>
             <i class="fa-brands fa-square-twitter text-xl text-gray-700"></i>
           </div>
-          <p class="mt-4 text-center text-xs text-gray-500">
+          <p class="mt-6 text-center text-xs text-gray-500">
             © 2026 Connecta. All rights reserved.
           </p>
         </footer>
       </div>
       <!--Main Content-->
-      <main class="col-span-4 mt-8 p-4 md:col-span-3">
-        <div class="mx-auto w-full max-w-md md:max-w-3xl">
+      <main class="mt-8 min-w-0 p-4">
+        <div class="mx-auto w-full max-w-md md:max-w-5xl">
           <h1
             class="mb-6 text-center text-2xl font-bold text-gray-800 md:text-3xl"
           >
@@ -277,7 +279,7 @@
                 alt="City view"
               />
               <div
-                class="text-gray-60 mb-3 flex items-center gap-6 pl-2 text-lg"
+                class="mb-3 flex items-center gap-6 pl-2 text-lg text-gray-600"
               >
                 <div class="flex items-center gap-1">
                   <button type="button" aria-label="Like Post">
@@ -354,7 +356,7 @@
                 alt="Cloudy sky"
               />
               <div
-                class="text-gray-60 mb-3 flex items-center gap-6 pl-2 text-lg"
+                class="mb-3 flex items-center gap-6 pl-2 text-lg text-gray-600"
               >
                 <div class="flex items-center gap-1">
                   <button type="button" aria-label="Like Post">
@@ -431,7 +433,7 @@
                 alt="Coffee"
               />
               <div
-                class="text-gray-60 mb-3 flex items-center gap-6 pl-2 text-lg"
+                class="mb-3 flex items-center gap-6 pl-2 text-lg text-gray-600"
               >
                 <div class="flex items-center gap-1">
                   <button type="button" aria-label="Like Post">
@@ -489,7 +491,7 @@
                 alt="Flower field"
               />
               <div
-                class="text-gray-60 mb-3 flex items-center gap-6 pl-2 text-lg"
+                class="mb-3 flex items-center gap-6 pl-2 text-lg text-gray-600"
               >
                 <div class="flex items-center gap-1">
                   <button type="button" aria-label="Like Post">
@@ -566,7 +568,7 @@
                 alt="Ice cream"
               />
               <div
-                class="text-gray-60 mb-3 flex items-center gap-6 pl-2 text-lg"
+                class="mb-3 flex items-center gap-6 pl-2 text-lg text-gray-600"
               >
                 <div class="flex items-center gap-1">
                   <button type="button" aria-label="Like Post">
@@ -643,7 +645,7 @@
                 alt="Smiling dog"
               />
               <div
-                class="text-gray-60 mb-3 flex items-center gap-6 pl-2 text-lg"
+                class="mb-3 flex items-center gap-6 pl-2 text-lg text-gray-600"
               >
                 <div class="flex items-center gap-1">
                   <button type="button" aria-label="Like Post">
