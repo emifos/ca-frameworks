@@ -4,11 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
     "dev": "tailwindcss -i ./css/input.css -o ./css/style.css --watch",
     "build": "tailwindcss -i ./css/input.css -o ./css/style.css --minify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/emifos/ca-frameworks.git"
   },
   "keywords": [],
   "author": "",
@@ -20,6 +21,8 @@
   "homepage": "https://github.com/emifos/ca-frameworks#readme",
   "devDependencies": {
     "@tailwindcss/cli": "^4.2.2",
+    "prettier": "^3.8.1",
+    "prettier-plugin-tailwindcss": "^0.7.2",
     "tailwindcss": "^4.2.2"
   }
 }
