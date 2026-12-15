@@ -2,19 +2,15 @@
 
 Connecta | Social Media App
 
----
+![Connecta Feed Page](/images/css-frameworks-img.jpg)
+
 
 ## **Description**
 
 This project is a front-end social media application built as part of the CSS Frameworks course at Noroff.
-This project is built with HTML, Tailwind CSS and a bit of JavaScript.
-This project focuses on design and layout using Tailwind CSS and is not fully functional.
-
----
+The project is built with HTML, Tailwind CSS and a bit of JavaScript and project focuses on design and layout using Tailwind CSS and is not fully functional.
 
 ## **Table of Contents**
-
----
 
 - [Built With](#BuiltWith)
 - [Installation](#Installation)
@@ -24,7 +20,6 @@ This project focuses on design and layout using Tailwind CSS and is not fully fu
 - [Resources/References](#Resources/References)
 - [AI-Log](#AI-Log)
 
----
 
 ## **Built With and Development Tools**
 
@@ -36,9 +31,9 @@ This project focuses on design and layout using Tailwind CSS and is not fully fu
 
 - Development tools: Prettier, Tailwind CSS IntelliSense
 
----
+## **Getting Started**
 
-## **Installation**
+### **Installation**
 
 Follow this steps to run the project locally
 
@@ -54,23 +49,26 @@ Follow this steps to run the project locally
  cd ca-frameworks
 ```
 
-3. Open the project in code editor (VS Code)
+3. Install dependencies 
 
 ```
- code .
+ npm install
 ```
 
-4. Start the project using Live Server.
+4. Start Tailwind 
 
-- Open index.html using Live Server Extension
+```
+ npm run dev
+```
 
----
+5. Open index.html with live Live Server extension in VS Code. 
+
 
 ## **Usage**
 
 After starting the project, you can explore a simulation of the application:
 
-- Log in to your account 
+- Log in to your account
 - View a user profile, this includes profile image, username, follow-button, area for posts-count, following, followers and a list of users post.
 - View all posts in the feed. View a search-bar for posts, form for create post and filters/sort options.
 
@@ -78,7 +76,6 @@ After starting the project, you can explore a simulation of the application:
 
 This project is licensed under the MIT License.
 
----
 
 ## **Contact**
 
@@ -86,7 +83,6 @@ Emilie Sofie Fosmo
 
 emilie.fosmo@hotmail.com
 
----
 
 ## **Resources/References**
 
