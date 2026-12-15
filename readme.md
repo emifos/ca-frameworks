@@ -10,6 +10,10 @@ Connecta | Social Media App
 This project is a front-end social media application built as part of the CSS Frameworks course at Noroff.
 The project is built with HTML, Tailwind CSS and a bit of JavaScript and project focuses on design and layout using Tailwind CSS and is not fully functional.
 
+## **Live Site**
+
+[Project Link](https://emifos.github.io/ca-frameworks/)
+
 ## **Table of Contents**
 
 - [Built With](#BuiltWith)
